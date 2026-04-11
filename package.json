@@ -22,7 +22,9 @@
   "scripts": {
     "build": "pnpm clean && tsup src/index.ts --format esm,cjs --dts --out-dir dist",
     "dev": "tsup src/index.ts --format esm,cjs --watch",
-    "clean": "rimraf dist"
+    "clean": "rimraf dist",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "keywords": [
     "iost",
@@ -44,10 +46,13 @@
   "devDependencies": {
     "@types/bn.js": "^5.2.0",
     "@types/elliptic": "^6.4.18",
+    "@types/node": "^24.0.10",
+    "dotenv": "^17.0.1",
     "rimraf": "^6.0.1",
     "tsup": "^8.5.0",
     "typescript": "^5.8.3",
-    "typescript-eslint": "^8.35.0"
+    "typescript-eslint": "^8.35.0",
+    "vitest": "^3.2.4"
   },
   "engines": {
     "node": ">=18.0.0"
