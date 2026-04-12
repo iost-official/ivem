@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Keep docs body readable on landing pages while preserving hero width. */
+.vocs_Content {
+  max-width: 76ch;
+  margin-left: auto;
+  margin-right: auto;
+}

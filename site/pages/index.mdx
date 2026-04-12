@@ -1,0 +1,60 @@
+---
+title: ivem · Modern IOST SDK
+content:
+  width: 100%
+layout: landing
+logo: false
+outline: false
+---
+
+import { Callout, HomePage } from 'vocs/components'
+
+<HomePage.Root>
+  <HomePage.Tagline>ivem</HomePage.Tagline>
+  <HomePage.Description>
+    Build reliable IOST apps with lightweight, composable, and type-safe clients.
+  </HomePage.Description>
+
+  <HomePage.Buttons>
+    <HomePage.Button href="/docs/getting-started" variant="accent">
+      Get started
+    </HomePage.Button>
+    <HomePage.Button href="/docs/installation">Installation</HomePage.Button>
+  </HomePage.Buttons>
+
+  <HomePage.InstallPackage name="@ivem/core" />
+</HomePage.Root>
+
+## Overview
+
+<article className="vocs_Content" data-v-content>
+
+```ts
+import { createPublicClient, createWalletClient, http, mainnet } from '@ivem/core'
+
+const publicClient = createPublicClient({
+  chain: mainnet,
+  transport: http(),
+})
+
+const walletClient = createWalletClient({
+  chain: mainnet,
+  transport: http(),
+})
+
+const chainInfo = await publicClient.getChainInfo()
+```
+
+## Why ivem
+
+- **Developer experience** Modular clients, clear docs, and explicit action APIs.
+- **Stability** Predictable wallet and public client behavior backed by targeted tests.
+- **Lightweight** Focused modules for transports, clients, and actions.
+- **Performance** Minimal layers between request, signing, and broadcast paths.
+- **Typed APIs** Type-safe entry points for contract calls, transfers, and chain queries.
+
+<Callout type="info">
+  ivem is designed to help teams build IOST apps with reliable clients, predictable behavior, and a modern TypeScript workflow.
+</Callout>
+
+</article>

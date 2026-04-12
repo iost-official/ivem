@@ -24,7 +24,10 @@
     "dev": "tsup src/index.ts --format esm,cjs --watch",
     "clean": "rimraf dist",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "docs:dev": "pnpm --filter site dev",
+    "docs:build": "pnpm --filter site build",
+    "docs:preview": "pnpm --filter site preview"
   },
   "keywords": [
     "iost",
