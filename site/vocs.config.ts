@@ -12,12 +12,12 @@ export default defineConfig({
     { text: 'Docs', link: '/docs/getting-started', match: '/docs' },
     {
       text: 'GitHub',
-      link: 'https://github.com/ivemlabs/ivem'
+      link: 'https://github.com/iost-official/ivem'
     }
   ],
-  socials: [{ icon: 'github', link: 'https://github.com/ivemlabs/ivem' }],
+  socials: [{ icon: 'github', link: 'https://github.com/iost-official/ivem' }],
   editLink: {
-    pattern: 'https://github.com/ivemlabs/ivem/edit/main/site/pages/:path',
+    pattern: 'https://github.com/iost-official/ivem/edit/main/site/pages/:path',
     text: 'Suggest changes to this page'
   },
   vite: {
