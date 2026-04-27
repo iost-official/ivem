@@ -3,8 +3,8 @@ import { defineConfig } from 'vocs'
 import { sidebar } from './sidebar'
 
 export default defineConfig({
-  title: 'ivem',
-  titleTemplate: '%s · ivem',
+  title: 'Ivem',
+  titleTemplate: '%s · Ivem',
   description: 'Modern IOST SDK with lightweight, composable, and type-safe clients.',
   rootDir: '.',
   sidebar,
