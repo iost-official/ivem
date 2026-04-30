@@ -27,7 +27,17 @@
     "test:watch": "vitest",
     "docs:dev": "pnpm --filter site dev",
     "docs:build": "pnpm --filter site build",
-    "docs:preview": "pnpm --filter site preview"
+    "docs:preview": "pnpm --filter site preview",
+    "examples:chain-info:dev": "pnpm --filter @ivem/example-chain-info dev",
+    "examples:sign-message:dev": "pnpm --filter @ivem/example-sign-message dev",
+    "examples:transfer:dev": "pnpm --filter @ivem/example-transfer dev",
+    "examples:add-permission:dev": "pnpm --filter @ivem/example-add-permission dev",
+    "examples:key-pair:dev": "pnpm --filter @ivem/example-key-pair dev",
+    "examples:igas:dev": "pnpm --filter @ivem/example-igas dev",
+    "examples:transport-request:dev": "pnpm --filter @ivem/example-transport-request dev",
+    "examples:iwallet-custom:dev": "pnpm --filter @ivem/example-iwallet-custom dev",
+    "examples:build": "pnpm --filter \"@ivem/example-*\" build",
+    "examples:lint": "pnpm --filter \"@ivem/example-*\" lint"
   },
   "keywords": [
     "iost",
